@@ -1,0 +1,338 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:5b21b6,100:7c3aed&height=230&section=header&text=Rahul%20Manoj%20Gupta&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Backend%20Engineer%20%7C%20Java%2C%20Spring%20Boot%2C%20Microservices%20and%20AI&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Rahul Manoj Gupta, Backend Engineer" />
+
+<a href="https://github.com/rahulgupta200">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Java+and+Spring+Boot+Backend+Engineer;Event-Driven+Systems+with+Apache+Kafka;AI+Agents%2C+RAG+and+Knowledge+Graphs;Patent+Filed+on+Distributed+Log+Systems" alt="Java and Spring Boot backend engineer, event-driven systems, AI agents and RAG" />
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/B.Tech-Computer%20Science%20Engineering-5b21b6?style=flat-square&labelColor=1e1b4b" alt="B.Tech Computer Science Engineering" />
+<img src="https://img.shields.io/badge/ITER%2C%20SOA%20University-Class%20of%202024-6d28d9?style=flat-square&labelColor=1e1b4b" alt="ITER, SOA University, class of 2024" />
+<img src="https://img.shields.io/badge/GPA-9.22%20%2F%2010-7c3aed?style=flat-square&labelColor=1e1b4b" alt="GPA 9.22 out of 10" />
+<img src="https://img.shields.io/badge/Location-Bangalore%2C%20India-4f46e5?style=flat-square&labelColor=1e1b4b" alt="Bangalore, India" />
+
+<br/><br/>
+
+<a href="https://github.com/rahulgupta200?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/rahulmanojgupta"><img src="https://img.shields.io/badge/LinkedIn-4f46e5?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:guptarahul8701@gmail.com"><img src="https://img.shields.io/badge/Email-5b21b6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/rahulgupta200"><img src="https://img.shields.io/badge/GitHub-1e1b4b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=rahulgupta200&label=Profile%20Views&color=7c3aed&style=flat-square" alt="Profile views" />
+<a href="https://github.com/rahulgupta200?tab=followers"><img src="https://img.shields.io/github/followers/rahulgupta200?label=Followers&style=flat-square&color=6d28d9&labelColor=1e1b4b" alt="Followers" /></a>
+<a href="https://github.com/rahulgupta200?tab=repositories"><img src="https://img.shields.io/github/stars/rahulgupta200?label=Stars&style=flat-square&color=4f46e5&labelColor=1e1b4b" alt="Stars" /></a>
+
+</div>
+
+---
+
+## About
+
+I am a backend engineer at **L&T Technology Services**, building and running production services in **Java and Spring Boot**. My work covers REST APIs, event-driven systems on Apache Kafka, API gateway management with Kong, and data modelling across MySQL and MongoDB.
+
+- **Software engineering:** 15+ production REST APIs, Kafka streaming for 10,000+ daily transactions, and 50% faster queries through schema and index design.
+- **AI / ML:** AI agent workflows, RAG and GraphRAG retrieval, and multimodal pipelines across video, audio and documents.
+- **Full stack:** backend first, with JavaScript, TypeScript and Next.js on the frontend when a product needs it.
+- **Product mindset:** I start from the problem and measure the result, such as the 40% cut in manual work from AI agent workflows.
+- **Research:** inventor on a filed Indian patent covering partition placement and leader election in distributed log systems.
+
+**Open to:** Backend Engineering &nbsp;•&nbsp; AI Engineering &nbsp;•&nbsp; Distributed Systems &nbsp;•&nbsp; Remote or Relocation
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,python,js,ts&theme=dark" alt="Java, Python, JavaScript, TypeScript" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,nextjs&theme=dark" alt="HTML, CSS, Next.js" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=spring,hibernate,fastapi,kafka,mysql,postgres,mongodb&theme=dark" alt="Spring, Hibernate, FastAPI, Kafka, MySQL, PostgreSQL, MongoDB" />
+
+<img src="https://img.shields.io/badge/Kong%20API%20Gateway-5b21b6?style=flat-square&logo=kong&logoColor=white" alt="Kong API Gateway" />
+<img src="https://img.shields.io/badge/HAProxy-6d28d9?style=flat-square" alt="HAProxy" />
+<img src="https://img.shields.io/badge/Neo4j-4f46e5?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
+<img src="https://img.shields.io/badge/ChromaDB-7c3aed?style=flat-square" alt="ChromaDB" />
+
+**Cloud, DevOps & Tooling**
+
+<img src="https://skillicons.dev/icons?i=gcp,docker,linux,git,github,maven,postman,idea,vscode&theme=dark" alt="Google Cloud, Docker, Linux, Git, GitHub, Maven, Postman, IntelliJ IDEA, VS Code" />
+
+</div>
+
+---
+
+## AI / ML Expertise
+
+| Domain | Proficiency | Details |
+| :--- | :--- | :--- |
+| **AI Agents** | Professional | LangChain, LangGraph, LangChain4j, LangGraph4j, multi-agent orchestration, human-in-the-loop workflows |
+| **Retrieval (RAG)** | Professional | GraphRAG, hybrid vector + BM25 search, ChromaDB, vector embeddings |
+| **Knowledge Graphs** | Professional | Neo4j, graph-backed retrieval, multi-hop question answering |
+| **LLM Integration** | Professional | OpenAI, Gemini, Groq, prompt engineering, provider fallback chains, schema-valid outputs |
+| **Speech & Multimodal** | Applied | Whisper ASR, CLIP, Sentence-Transformers, semantic search over video |
+| **Computer Vision** | Applied | YOLOv8, OCR, 3D-CNN action recognition |
+
+---
+
+## Featured Projects
+
+<details>
+<summary><b>ReqToProtocol AI: Multi-Agent Test Protocol Generator</b></summary>
+
+<br/>
+
+> Turns one software requirement and its supporting files into risk-ranked, traceable test cases.
+
+| Attribute | Details |
+| :--- | :--- |
+| **Stack** | Python, FastAPI, LangGraph, GraphRAG, ChromaDB, Neo4j, MongoDB, Whisper, Next.js, TypeScript, Docker Compose |
+| **Scale** | 12-stage agent pipeline; prototype version with 16 FastAPI services behind an API gateway |
+| **Performance** | Live progress over Server-Sent Events; 3-provider LLM fallback chain with an offline rule-based generator |
+| **Security** | JWT authentication, OAuth2 login, role-based access control, rate limiting, SSRF-guarded HTTP execution |
+| **Impact** | Traceability matrix, coverage score and 10 export formats, including Postman and OpenAPI |
+| **Repository** | Not public |
+
+Writing test cases from requirements by hand is slow, and scenarios get missed when details are spread across documents, websites, API specs and code. The system retrieves context with hybrid vector + BM25 search and one-hop knowledge graph expansion, then moves through 12 agent stages with two human checkpoints and resumable state. It was selected for a demo at a company hackathon.
+
+</details>
+
+<details>
+<summary><b>AI Backend Orchestration Platform</b></summary>
+
+<br/>
+
+> Event-driven backend that runs AI agent workflows as asynchronous tasks.
+
+| Attribute | Details |
+| :--- | :--- |
+| **Stack** | Java, Spring Boot, Apache Kafka, MongoDB, LangChain, AI Agents, RAG |
+| **Scale** | 10,000+ requests daily |
+| **Performance** | 60% lower response times through asynchronous processing |
+| **Security** | Details not published |
+| **Impact** | 99.9% uptime, with LLM answers grounded in domain data |
+| **Repository** | Not public |
+
+Agent workflows are slow and unpredictable when they run inside a request. This platform moves them onto Apache Kafka, so work is processed asynchronously and the API stays responsive. A RAG pipeline with knowledge graph-backed retrieval grounds model responses in domain-specific data.
+
+</details>
+
+<details>
+<summary><b>Cloud Vendor Management System</b></summary>
+
+<br/>
+
+> Vendor management backend with role-based access and tested service layers.
+
+| Attribute | Details |
+| :--- | :--- |
+| **Stack** | Java, Spring Boot, Spring Data JPA, MySQL, REST APIs, JUnit 5, Mockito |
+| **Scale** | 200+ vendor records |
+| **Performance** | Layered controller, service and repository design |
+| **Security** | Role-based access control |
+| **Impact** | One system for vendor records, with REST integrations |
+| **Repository** | Not public |
+
+An enterprise vendor management backend covering the full record lifecycle through RESTful APIs. Unit tests with JUnit 5 and Mockito cover the controller, service and repository layers.
+
+</details>
+
+<details>
+<summary><b>Course Management System</b></summary>
+
+<br/>
+
+> Spring Boot backend for managing academic courses.
+
+| Attribute | Details |
+| :--- | :--- |
+| **Stack** | Java, Spring Boot, Hibernate, MySQL, REST APIs |
+| **Scale** | Single-service application |
+| **Performance** | Hibernate ORM over MySQL |
+| **Security** | Details not published |
+| **Impact** | Complete create, read, update and delete flow for courses |
+| **Repository** | [course-management-Using_Spring-Boot](https://github.com/rahulgupta200/course-management-Using_Spring-Boot) |
+
+A Spring Boot application that exposes course data through REST APIs and persists it with Hibernate and MySQL.
+
+</details>
+
+---
+
+## Experience
+
+### Engineer, Backend
+
+**L&T Technology Services, Bangalore** &nbsp;|&nbsp; Jul 2024 – Present
+
+Builds and runs production backend services, and connects AI agents and retrieval systems to them.
+
+- Built and maintained 15+ production REST APIs with Spring Boot and Spring Security.
+- Engineered an Apache Kafka event-driven architecture for 10,000+ daily transactions.
+- Improved query performance by 50% through MySQL and MongoDB schema and index design.
+- Managed Kong API Gateway and HAProxy for routing, load balancing and security across 10+ services.
+- Implemented AI agent workflows with LangChain and RAG that reduced manual intervention by 40%.
+
+`Java` `Spring Boot` `Apache Kafka` `Kong` `HAProxy` `MySQL` `MongoDB` `LangChain` `RAG` `GraphRAG`
+
+### Summer Intern, Software Engineering
+
+**Persistent Systems** &nbsp;|&nbsp; Jun 2023 – Aug 2023
+
+Completed intensive training in software engineering fundamentals.
+
+- Finished 8 project modules in Java, data structures and algorithms, and database management systems.
+
+`Java` `Data Structures` `Algorithms` `DBMS`
+
+### Product Consultant Intern
+
+**HighRadius, Bhubaneswar** &nbsp;|&nbsp; May 2023 – Jun 2023
+
+Analyzed B2B enterprise workflows and reporting.
+
+- Identified 5+ process optimization opportunities.
+- Reduced report generation time by 20% through advanced SQL query design.
+
+`SQL` `Process Analysis` `Reporting`
+
+---
+
+## Achievements
+
+<div align="center">
+
+| Recognition | Details |
+| :---: | :---: |
+| **Patent Filed** | Method for Managing Partition Placement and Leadership in Distributed Log Systems, Indian Patent Office, Application No. IN202641029265 |
+| **Rising Star Award** | L&T Technology Services, awarded to the top 1% of employees |
+| **CTO Certificate of Recognition** | L&T Technology Services, for the patent application, March 2026 |
+| **Hackathon Demo Selection** | ReqToProtocol AI, selected for a company hackathon demo |
+
+</div>
+
+---
+
+## Certifications
+
+<div align="center">
+
+**Google Cloud**
+
+<img src="https://img.shields.io/badge/30%20Days%20of%20Google%20Cloud-GDSC-4f46e5?style=for-the-badge&logo=googlecloud&logoColor=white&labelColor=1e1b4b" alt="30 Days of Google Cloud, GDSC" />
+
+**PwC**
+
+<img src="https://img.shields.io/badge/Launchpad%20Program-PwC-5b21b6?style=for-the-badge&labelColor=1e1b4b" alt="PwC Launchpad Program" />
+
+**TATA**
+
+<img src="https://img.shields.io/badge/Data%20Visualization-TATA-6d28d9?style=for-the-badge&labelColor=1e1b4b" alt="TATA Data Visualization" />
+
+**GlobNet Systems**
+
+<img src="https://img.shields.io/badge/C%20Programming-GlobNet%20Systems-7c3aed?style=for-the-badge&logo=c&logoColor=white&labelColor=1e1b4b" alt="C Programming, GlobNet Systems" />
+
+</div>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=rahulgupta200&show_icons=true&hide_border=true&bg_color=0f0a1f&title_color=a78bfa&icon_color=7c3aed&text_color=e0e7ff" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rahulgupta200&layout=compact&hide_border=true&bg_color=0f0a1f&title_color=a78bfa&text_color=e0e7ff" alt="Top languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=rahulgupta200&hide_border=true&background=0f0a1f&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c4b5fd&currStreakNum=e0e7ff&sideNums=e0e7ff&dates=a5b4fc&stroke=312e81" alt="GitHub streak" />
+
+</div>
+
+---
+
+## GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-trophies.vercel.app/?username=rahulgupta200&theme=tokyonight&title=MultiLanguage,LongTimeUser,Repositories,PullRequest,Issues&no-frame=true&no-bg=true&column=5&margin-w=12&margin-h=12" alt="GitHub trophies" />
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulgupta200&bg_color=0f0a1f&color=c4b5fd&line=7c3aed&point=e0e7ff&area=true&area_color=5b21b6&hide_border=true" width="100%" alt="Contribution activity graph" />
+
+</div>
+
+---
+
+## Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/rahulgupta200/rahulgupta200/output/github-snake.svg" width="100%" alt="Snake animation of the contribution graph" />
+
+</div>
+
+---
+
+## Current Focus
+
+```yaml
+learning:
+  - Distributed log systems and leader election
+  - Retrieval quality for GraphRAG
+
+building:
+  - Spring Boot microservices and Kafka event flows
+  - AI agent workflows with LangChain and LangGraph
+
+exploring:
+  - LangChain4j and LangGraph4j for AI agents in Java
+  - Multimodal search across video, audio and documents
+
+open_to:
+  - Backend Engineer roles
+  - AI Engineer roles
+  - Remote work or relocation
+```
+
+---
+
+## Connect
+
+<div align="center">
+
+<a href="mailto:guptarahul8701@gmail.com"><img src="https://img.shields.io/badge/Gmail-5b21b6?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/rahulmanojgupta"><img src="https://img.shields.io/badge/LinkedIn-4f46e5?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/rahulgupta200"><img src="https://img.shields.io/badge/GitHub-1e1b4b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/rahulgupta200?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge" alt="Portfolio" /></a>
+
+</div>
+
+---
+
+<div align="center">
+
+*Reliable systems first, intelligent systems on top.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:5b21b6,100:1e1b4b&height=130&section=footer" width="100%" alt="" />
+
+</div>
