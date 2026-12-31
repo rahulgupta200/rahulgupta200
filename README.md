@@ -30,7 +30,6 @@ I am a backend engineer at **L&T Technology Services**, building and running pro
 
 - **Software engineering:** 15+ production REST APIs, Kafka streaming for 10,000+ daily transactions, and 50% faster queries through schema and index design.
 - **AI / ML:** AI agent workflows, RAG and GraphRAG retrieval, and multimodal pipelines across video, audio and documents.
-- **Full stack:** backend first, with JavaScript, TypeScript and Next.js on the frontend when a product needs it.
 - **Product mindset:** I start from the problem and measure the result, such as the 40% cut in manual work from AI agent workflows.
 - **Research:** inventor on a filed Indian patent covering partition placement and leader election in distributed log systems.
 
@@ -47,11 +46,7 @@ I am a backend engineer at **L&T Technology Services**, building and running pro
 <h4>Languages</h4>
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,js,ts,python&theme=dark" alt="Java, JavaScript, TypeScript, Python" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/SQL-0e7490?style=for-the-badge" alt="SQL" />
+<img src="https://skillicons.dev/icons?i=java,cpp,python&theme=dark" alt="Java, C++, Python" />
 </p>
 
 <h4>Backend</h4>
@@ -114,7 +109,7 @@ I am a backend engineer at **L&T Technology Services**, building and running pro
 <h4>Frontend</h4>
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,nextjs&theme=dark" alt="HTML, CSS, Next.js" />
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML, CSS" />
 </p>
 
 <h4>Cloud, Testing &amp; Tools</h4>
@@ -157,7 +152,7 @@ I am a backend engineer at **L&T Technology Services**, building and running pro
 
 | Attribute | Details |
 | :--- | :--- |
-| **Stack** | Python, FastAPI, LangGraph, GraphRAG, ChromaDB, Neo4j, MongoDB, Whisper, Next.js, TypeScript, Docker Compose |
+| **Stack** | Python, FastAPI, LangGraph, GraphRAG, ChromaDB, Neo4j, MongoDB, Whisper, Docker Compose |
 | **Scale** | 12-stage agent pipeline; prototype version with 16 FastAPI services behind an API gateway |
 | **Performance** | Live progress over Server-Sent Events; 3-provider LLM fallback chain with an offline rule-based generator |
 | **Security** | JWT authentication, OAuth2 login, role-based access control, rate limiting, SSRF-guarded HTTP execution |
