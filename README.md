@@ -44,26 +44,90 @@ I am a backend engineer at **L&T Technology Services**, building and running pro
 
 <div align="center">
 
-**Languages**
+<h4>Languages</h4>
 
-<img src="https://skillicons.dev/icons?i=java,python,js,ts&theme=dark" alt="Java, Python, JavaScript, TypeScript" />
+<p>
+<img src="https://skillicons.dev/icons?i=java,js,ts,python&theme=dark" alt="Java, JavaScript, TypeScript, Python" />
+</p>
 
-**Frontend**
+<p>
+<img src="https://img.shields.io/badge/SQL-0e7490?style=for-the-badge" alt="SQL" />
+</p>
 
+<h4>Backend</h4>
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring,hibernate,fastapi&theme=dark" alt="Spring, Hibernate, FastAPI" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Spring%20Boot-0369a1?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/Spring%20Security-0369a1?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
+<img src="https://img.shields.io/badge/Spring%20Data%20JPA-0369a1?style=for-the-badge" alt="Spring Data JPA" />
+<img src="https://img.shields.io/badge/Microservices-0369a1?style=for-the-badge" alt="Microservices" />
+<img src="https://img.shields.io/badge/REST%20APIs-0369a1?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Server--Sent%20Events-0369a1?style=for-the-badge" alt="Server-Sent Events" />
+</p>
+
+<h4>API Gateway &amp; Security</h4>
+
+<p>
+<img src="https://img.shields.io/badge/Kong%20API%20Gateway-0f766e?style=for-the-badge&logo=kong&logoColor=white" alt="Kong API Gateway" />
+<img src="https://img.shields.io/badge/HAProxy-0f766e?style=for-the-badge" alt="HAProxy" />
+<img src="https://img.shields.io/badge/JWT-0f766e?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+<img src="https://img.shields.io/badge/OAuth2-0f766e?style=for-the-badge" alt="OAuth2" />
+<img src="https://img.shields.io/badge/RBAC-0f766e?style=for-the-badge" alt="RBAC" />
+<img src="https://img.shields.io/badge/Rate%20Limiting-0f766e?style=for-the-badge" alt="Rate Limiting" />
+<img src="https://img.shields.io/badge/Webhooks-0f766e?style=for-the-badge" alt="Webhooks" />
+</p>
+
+<h4>AI Agents &amp; Retrieval</h4>
+
+<p>
+<img src="https://img.shields.io/badge/LangChain-0891b2?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/LangGraph-0891b2?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/LangChain4j-0891b2?style=for-the-badge" alt="LangChain4j" />
+<img src="https://img.shields.io/badge/LangGraph4j-0891b2?style=for-the-badge" alt="LangGraph4j" />
+<img src="https://img.shields.io/badge/RAG-0891b2?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/GraphRAG-0891b2?style=for-the-badge" alt="GraphRAG" />
+<img src="https://img.shields.io/badge/Knowledge%20Graphs-0891b2?style=for-the-badge" alt="Knowledge Graphs" />
+<img src="https://img.shields.io/badge/Multi--Agent%20Orchestration-0891b2?style=for-the-badge" alt="Multi-Agent Orchestration" />
+<img src="https://img.shields.io/badge/Hybrid%20Search-0891b2?style=for-the-badge" alt="Hybrid Search" />
+<img src="https://img.shields.io/badge/Gemini-0891b2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/OpenAI-0891b2?style=for-the-badge" alt="OpenAI" />
+<img src="https://img.shields.io/badge/Groq-0891b2?style=for-the-badge" alt="Groq" />
+</p>
+
+<h4>Data &amp; Streaming</h4>
+
+<p>
+<img src="https://skillicons.dev/icons?i=kafka,mysql,postgres,mongodb&theme=dark" alt="Apache Kafka, MySQL, PostgreSQL, MongoDB" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Neo4j-0e7490?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
+<img src="https://img.shields.io/badge/ChromaDB-0e7490?style=for-the-badge" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/Event--Driven%20Architecture-0e7490?style=for-the-badge" alt="Event-Driven Architecture" />
+<img src="https://img.shields.io/badge/Query%20Optimization-0e7490?style=for-the-badge" alt="Query Optimization" />
+</p>
+
+<h4>Frontend</h4>
+
+<p>
 <img src="https://skillicons.dev/icons?i=html,css,nextjs&theme=dark" alt="HTML, CSS, Next.js" />
+</p>
 
-**Backend & Databases**
+<h4>Cloud, Testing &amp; Tools</h4>
 
-<img src="https://skillicons.dev/icons?i=spring,hibernate,fastapi,kafka,mysql,postgres,mongodb&theme=dark" alt="Spring, Hibernate, FastAPI, Kafka, MySQL, PostgreSQL, MongoDB" />
-
-<img src="https://img.shields.io/badge/Kong%20API%20Gateway-0e7490?style=flat-square&logo=kong&logoColor=white" alt="Kong API Gateway" />
-<img src="https://img.shields.io/badge/HAProxy-0369a1?style=flat-square" alt="HAProxy" />
-<img src="https://img.shields.io/badge/Neo4j-0f766e?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
-<img src="https://img.shields.io/badge/ChromaDB-0891b2?style=flat-square" alt="ChromaDB" />
-
-**Cloud, DevOps & Tooling**
-
+<p>
 <img src="https://skillicons.dev/icons?i=gcp,docker,linux,git,github,maven,postman,idea,vscode&theme=dark" alt="Google Cloud, Docker, Linux, Git, GitHub, Maven, Postman, IntelliJ IDEA, VS Code" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/JUnit%205-0f766e?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
+<img src="https://img.shields.io/badge/Mockito-0f766e?style=for-the-badge" alt="Mockito" />
+<img src="https://img.shields.io/badge/OpenAPI-0f766e?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
+</p>
 
 </div>
 
