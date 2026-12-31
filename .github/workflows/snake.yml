@@ -20,12 +20,12 @@ jobs:
           mkdir -p dist
           curl -fsSL --retry 3 --max-time 60 "https://github-trophies.vercel.app/?username=${{ github.repository_owner }}&theme=matrix&title=MultiLanguage,LongTimeUser,Repositories,PullRequest,Issues&no-frame=true&no-bg=true&column=5&margin-w=12&margin-h=12" -o dist/trophies.svg
           grep -q "<svg" dist/trophies.svg
-          sed -i "s/#00ff00/#67e8f9/g; s/#00cc00/#22d3ee/g; s/#002200/#0f2236/g" dist/trophies.svg
+          sed -i "s/#00ff00/#c9d1d9/g; s/#00cc00/#ff5a45/g; s/#002200/#161b22/g" dist/trophies.svg
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#22d3ee&color_dots=#132238,#155e75,#0e7490,#0891b2,#22d3ee
+            dist/github-snake.svg?color_snake=#ff5a45&color_dots=#161b22,#5a1a14,#8f2a1f,#c93d2d,#ff5a45
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
