@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-glass-still.webp" />
-<img src="./assets/hero-glass.webp" width="100%" alt="Rahul Gupta, backend engineer in Bengaluru. A stack of glass slabs turns in order: the red one leads and the others follow." />
-</picture>
+<img src="./assets/hero-dark.webp" width="100%" alt="Rahul Gupta, backend engineer in Bengaluru. A stack of glass slabs turns in order: the red one leads and the others follow." />
 
 <img src="https://img.shields.io/badge/B.Tech-Computer%20Science%20Engineering-24292f?style=flat-square&labelColor=57606a" alt="B.Tech Computer Science Engineering" />
 <img src="https://img.shields.io/badge/ITER%2C%20SOA%20University-Class%20of%202024-24292f?style=flat-square&labelColor=57606a" alt="ITER, SOA University, class of 2024" />
@@ -32,10 +29,7 @@ I am a backend engineer at **L&T Technology Services**, building and running pro
 
 <div align="center">
 
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="./assets/skills-glass-still.webp" />
-<img src="./assets/skills-glass.webp" width="100%" alt="Skills rolling past a glass bar: Java, Spring Boot, Kafka, Kong, LangChain, LangGraph, RAG, Neo4j" />
-</picture>
+<img src="./assets/skills-dark.webp" width="100%" alt="Skills rolling past a glass bar: Java, Spring Boot, Kafka, Kong, LangChain, LangGraph, RAG, Neo4j" />
 
 <h4>Languages</h4>
 
